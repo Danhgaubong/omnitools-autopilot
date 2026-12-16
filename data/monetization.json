@@ -1,0 +1,61 @@
+{
+  "siteName": "OmniTools",
+  "baseUrl": "https://danhgaubong.github.io/omnitools-autopilot",
+  "indexNowKey": "8f4e2a9c1d7b3e6a5c0f9b2d4e8a1c7f",
+  "adsenseClientId": "",
+  "dailyDripCount": 3,
+  "sponsors": {
+    "en": {
+      "image": {
+        "title": "Need Fast Global CDN & Zero-Egress Image Hosting?",
+        "desc": "Deploy static sites and edge storage free with Cloudflare Pages & R2.",
+        "cta": "Explore Free Cloud Tier →",
+        "url": "https://pages.cloudflare.com/"
+      },
+      "pdf": {
+        "title": "Protect Sensitive PDF Contracts with End-to-End Encrypted Cloud Drive",
+        "desc": "Zero-knowledge encrypted storage for legal, tax, and passport documents.",
+        "cta": "Get Free Encrypted Drive →",
+        "url": "https://proton.me/drive"
+      },
+      "security": {
+        "title": "Never Lose Another Password Across All Devices",
+        "desc": "Open-source zero-knowledge password vault for teams and individuals.",
+        "cta": "Try Open-Source Vault →",
+        "url": "https://bitwarden.com/"
+      },
+      "default": {
+        "title": "100% Client-Side Privacy Utilities — Bookmark OmniTools",
+        "desc": "Your files, photos, and financial numbers never leave your browser.",
+        "cta": "Browse All 100+ Free Tools →",
+        "url": "#all-tools"
+      }
+    },
+    "vi": {
+      "image": {
+        "title": "Cần Đóng Khung Ảnh Sale Hàng Loạt & Tính Lãi Ròng Sàn TMĐT?",
+        "desc": "Tối ưu ảnh sản phẩm chuẩn SEO sàn và kiểm soát biên lợi nhuận thực tế.",
+        "cta": "Khám phá bộ công cụ →",
+        "url": "#all-tools"
+      },
+      "pdf": {
+        "title": "Lưu Trữ Hồ Sơ & Tài Liệu PDF Bảo Mật Mã Hóa Đầu Cuối",
+        "desc": "Bảo vệ giấy tờ cá nhân, hợp đồng và báo giá an toàn trên đám mây mã hóa.",
+        "cta": "Tạo kho lưu trữ miễn phí →",
+        "url": "https://proton.me/drive"
+      },
+      "security": {
+        "title": "Quản Lý Mật Khẩu Mã Hóa Đa Thiết Bị Mã Nguồn Mở",
+        "desc": "Đồng bộ mật khẩu mạnh tự động trên iPhone, Mac, Windows an toàn tuyệt đối.",
+        "cta": "Xem trình quản lý miễn phí →",
+        "url": "https://bitwarden.com/"
+      },
+      "default": {
+        "title": "Xử Lý 100% Ngay Trên Trình Duyệt — Không Bao Giờ Tải File Lên Máy Chủ",
+        "desc": "Lưu trang OmniTools (Ctrl+D / Cmd+D) để dùng miễn phí trọn đời không quảng cáo độc hại.",
+        "cta": "Xem toàn bộ 100+ công cụ →",
+        "url": "#all-tools"
+      }
+    }
+  }
+}

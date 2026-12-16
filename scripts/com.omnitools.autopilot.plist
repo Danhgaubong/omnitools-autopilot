@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.omnitools.autopilot</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>/Users/nhungalostore/Projects/omnitools-autopilot/scripts/autopilot_daemon.sh</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>/Users/nhungalostore/Projects/omnitools-autopilot</string>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key>
+    <integer>9</integer>
+    <key>Minute</key>
+    <integer>15</integer>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>/Users/nhungalostore/Projects/omnitools-autopilot/logs/launchd.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/nhungalostore/Projects/omnitools-autopilot/logs/launchd.err.log</string>
+  <key>RunAtLoad</key>
+  <false/>
+</dict>
+</plist>
