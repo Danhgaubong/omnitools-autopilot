@@ -1,5 +1,5 @@
 # OmniTools — Privacy-First Client-Side Web Utilities
-> 114 free browser tools for image compression, PDF creation, static QR codes, finance math, and developer formatting. Zero uploads, works offline.
+> 117 free browser tools for image compression, PDF creation, static QR codes, finance math, and developer formatting. Zero uploads, works offline.
 
 ## English Tools
 - [Compress Image to Under 20KB Instantly](https://danhgaubong.github.io/omnitools-autopilot/en/compress-image-to-20kb/): Free privacy-first tool to compress JPG, PNG, and WebP images to 20KB or less right in your browser. Ideal for passport, visa, job portals, and web uploads.
